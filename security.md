@@ -54,4 +54,4 @@ PulseDB is designed to meet Atlassian's **Runs on Atlassian** program: it runs o
 
 ## Reporting a security issue
 
-Please email **support@sentire-labs.com** with the subject "Security". We will acknowledge reports within 2 business days and keep you updated until the issue is resolved.
+Please email **support@sentire-labs.com** with the subject "Security". We will acknowledge reports within 2 business days and keep you updated until the issue is resolved. Our full process is in the [security incident response plan](../incident-response/).
